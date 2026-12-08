@@ -1,6 +1,6 @@
 # Hi, I'm Diya 👋
 
-**Final‑year B.Tech CSE student at VIT Bhopal (CGPA 9.26, graduating May 2027)**
+**Final‑year B.Tech CSE student at Vellore Institute of Technology (graduating May 2027)**
 
 I build AI/ML, backend, and full‑stack solutions and write about CS education and career navigation.
 
